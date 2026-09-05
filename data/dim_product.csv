@@ -1,0 +1,15 @@
+product_id,product_code,product_name,product_category,product_group,is_shariah_compliant,launch_date
+1,CUR-STD,Amarco Current Account,Current Account,Deposit,True,2015-01-01
+2,SAV-STD,Amarco Smart Saver,Savings,Deposit,True,2015-01-01
+3,SAV-JNR,Amarco Junior Saver,Savings,Deposit,True,2015-01-01
+4,TD-6M,Time Deposit 6M (Murabaha),Time Deposit,Deposit,True,2015-01-01
+5,TD-12M,Time Deposit 12M (Murabaha),Time Deposit,Deposit,True,2015-01-01
+6,PF-PERS,Personal Finance,Personal Finance,Financing,True,2015-01-01
+7,PF-AUTO,Auto Finance (Ijarah),Auto Finance,Financing,True,2015-01-01
+8,PF-MORT,Home Finance (Murabaha),Mortgage,Financing,True,2015-01-01
+9,SME-WC,SME Working Capital Finance,SME Finance,Financing,True,2015-01-01
+10,SME-EQ,SME Equipment Finance,SME Finance,Financing,True,2015-01-01
+11,CC-CLSC,Amarco Classic Credit Card,Credit Card,Card,True,2015-01-01
+12,CC-PLAT,Amarco Platinum Credit Card,Credit Card,Card,True,2015-01-01
+13,CC-INFT,Amarco Infinite Credit Card,Credit Card,Card,True,2024-02-01
+14,DIG-WLT,Amarco Digital Wallet,Digital,Deposit,True,2023-06-01

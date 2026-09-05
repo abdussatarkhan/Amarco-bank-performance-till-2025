@@ -1,0 +1,28 @@
+{
+  "name": "Amarco Bank",
+  "dataColors": ["#C9A227", "#279073", "#4FD1C5", "#C1554A", "#D8C39C", "#8B93A1", "#E3BE49", "#1F7A5C"],
+  "background": "#0D1117",
+  "foreground": "#EDE6D8",
+  "tableAccent": "#C9A227",
+  "good": "#279073",
+  "bad": "#C1554A",
+  "neutral": "#D8C39C",
+  "maximum": "#E3BE49",
+  "center": "#8B93A1",
+  "minimum": "#131922",
+  "null": "#545E6E",
+  "textClasses": {
+    "callout": { "fontSize": 32, "fontFace": "DIN", "color": "#EDE6D8" },
+    "title": { "fontSize": 12, "fontFace": "Segoe UI Semibold", "color": "#EDE6D8" },
+    "header": { "fontSize": 10.67, "fontFace": "Segoe UI Semibold", "color": "#8B93A1" },
+    "label": { "fontSize": 10, "fontFace": "Segoe UI", "color": "#EDE6D8" }
+  },
+  "visualStyles": {
+    "*": {
+      "*": {
+        "background": [ { "color": { "solid": { "color": "#131922" } } } ],
+        "border": [ { "show": true, "color": { "solid": { "color": "#1E2735" } }, "radius": 2 } ]
+      }
+    }
+  }
+}

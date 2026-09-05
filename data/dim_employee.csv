@@ -1,0 +1,561 @@
+employee_id,employee_code,full_name,role,branch_id,hire_date,is_saudi_national,is_active
+1,EMP1001,Allison Hill,Credit Analyst,1,2022-08-21,True,True
+2,EMP1002,Noah Rhodes,Teller,1,2023-08-12,True,True
+3,EMP1003,Angie Henderson,Financial Advisor,1,2019-11-18,True,True
+4,EMP1004,Daniel Wagner,Customer Service Officer,1,2022-11-17,True,True
+5,EMP1005,Cristian Santos,Credit Analyst,1,2020-01-21,True,True
+6,EMP1006,Connie Lawrence,Customer Service Officer,1,2022-03-29,True,True
+7,EMP1007,Abigail Shaffer,Relationship Manager,1,2016-01-13,True,True
+8,EMP1008,Gina Moore,Financial Advisor,1,2023-08-04,True,True
+9,EMP1009,Gabrielle Davis,Relationship Manager,1,2022-03-18,True,True
+10,EMP1010,Ryan Munoz,Digital Banking Specialist,1,2023-08-30,True,True
+11,EMP1011,Monica Herrera,Customer Service Officer,1,2019-11-18,True,True
+12,EMP1012,Jamie Arnold,Financial Advisor,1,2016-08-27,False,True
+13,EMP1013,Lisa Hensley,Financial Advisor,1,2015-09-16,True,True
+14,EMP1014,Michele Williams,Customer Service Officer,1,2019-10-25,True,True
+15,EMP1015,Dylan Miller,Teller,1,2023-10-25,True,True
+16,EMP1016,Brian Ramirez,Relationship Manager,1,2024-04-11,False,True
+17,EMP1017,Holly Wood,Teller,1,2015-02-09,True,True
+18,EMP1018,Derek Zuniga,Customer Service Officer,1,2018-06-12,True,True
+19,EMP1019,Lisa Jackson,Credit Analyst,1,2017-08-30,False,True
+20,EMP1020,Carla Gray,Digital Banking Specialist,1,2018-07-02,True,True
+21,EMP1021,Margaret Hawkins DDS,Customer Service Officer,1,2017-07-31,True,True
+22,EMP1022,Patty Perez,Credit Analyst,1,2018-05-20,True,True
+23,EMP1023,Ethan Adams,Teller,1,2017-03-19,True,True
+24,EMP1024,Tommy Walter,Digital Banking Specialist,1,2024-11-19,True,True
+25,EMP1025,Matthew Foster,Financial Advisor,1,2020-10-26,False,True
+26,EMP1026,Judy Baker,Credit Analyst,1,2016-08-27,False,True
+27,EMP1027,Justin Baker,Customer Service Officer,1,2017-06-09,True,True
+28,EMP1028,Stephanie Ross,Customer Service Officer,1,2015-03-30,True,True
+29,EMP1029,Zachary Hicks,Credit Analyst,2,2025-09-17,True,True
+30,EMP1030,Anthony Rodriguez,Teller,2,2024-04-14,True,True
+31,EMP1031,Rebecca Henderson,Teller,2,2025-10-20,True,True
+32,EMP1032,James Ferrell,SME Advisor,2,2025-08-11,True,True
+33,EMP1033,Tricia Valencia,Credit Analyst,2,2025-03-12,False,True
+34,EMP1034,Nathan Maldonado,Teller,2,2024-09-03,True,True
+35,EMP1035,Debra Davidson,Relationship Manager,2,2025-01-06,True,True
+36,EMP1036,Jeffrey Chavez,Financial Advisor,2,2024-07-12,True,True
+37,EMP1037,Sherri Baker,Teller,2,2024-05-02,False,True
+38,EMP1038,Cassandra Gaines,Credit Analyst,3,2025-07-14,False,True
+39,EMP1039,Elizabeth Fowler,Relationship Manager,3,2025-10-04,False,True
+40,EMP1040,Brittany Farmer,Teller,3,2025-01-28,True,True
+41,EMP1041,Paula Moreno,Digital Banking Specialist,3,2025-06-20,True,True
+42,EMP1042,Fred Smith,Relationship Manager,3,2025-11-17,True,True
+43,EMP1043,Sherry Decker,Relationship Manager,3,2025-02-20,True,True
+44,EMP1044,Anthony Humphrey,Digital Banking Specialist,3,2025-09-08,True,True
+45,EMP1045,Angelica Tucker,Credit Analyst,3,2025-03-03,True,True
+46,EMP1046,Philip Cannon,Relationship Manager,3,2025-08-01,True,True
+47,EMP1047,John Pierce,Credit Analyst,4,2025-05-14,True,True
+48,EMP1048,Shane Henderson,Customer Service Officer,4,2025-10-14,False,True
+49,EMP1049,Joshua Blair,Financial Advisor,4,2025-07-22,True,True
+50,EMP1050,Eric Carney,Customer Service Officer,4,2025-08-11,False,True
+51,EMP1051,Jessica Holmes,Teller,4,2025-06-22,True,True
+52,EMP1052,Danny Morgan,SME Advisor,4,2025-06-30,True,True
+53,EMP1053,Crystal Robinson,Customer Service Officer,4,2025-09-20,True,True
+54,EMP1054,Mark Perez,Teller,4,2025-03-13,True,True
+55,EMP1055,Shannon Jones,Teller,4,2025-10-12,True,True
+56,EMP1056,Michael Lewis,Teller,5,2025-05-02,True,True
+57,EMP1057,Timothy Duncan,Relationship Manager,5,2022-07-14,True,True
+58,EMP1058,Richard Aguirre,Customer Service Officer,5,2024-09-02,True,True
+59,EMP1059,Brent Jordan,Teller,5,2024-06-19,True,True
+60,EMP1060,John Daniel,SME Advisor,5,2023-12-22,True,True
+61,EMP1061,Victoria Garcia,Teller,5,2022-03-09,True,True
+62,EMP1062,Gerald Hensley,Financial Advisor,5,2023-04-15,True,True
+63,EMP1063,Connor West,Customer Service Officer,5,2018-08-12,True,True
+64,EMP1064,Donald Wright,Relationship Manager,5,2019-03-31,False,True
+65,EMP1065,Jessica Callahan,SME Advisor,5,2023-08-19,False,True
+66,EMP1066,Amber Kidd,Credit Analyst,5,2020-04-28,False,True
+67,EMP1067,Tracy House,Credit Analyst,5,2023-03-06,True,True
+68,EMP1068,Carol Tucker,Customer Service Officer,5,2024-08-20,False,True
+69,EMP1069,James Brown,Branch Manager,5,2024-09-10,True,True
+70,EMP1070,William Baker,Relationship Manager,6,2017-09-22,True,True
+71,EMP1071,Jordan Henderson,Teller,6,2017-11-28,True,True
+72,EMP1072,Whitney Peters,Teller,6,2019-07-21,True,True
+73,EMP1073,Brittney Phillips,Teller,6,2018-12-31,False,True
+74,EMP1074,Lauren Daniels,Financial Advisor,6,2022-06-27,True,True
+75,EMP1075,Amy Silva,SME Advisor,6,2025-01-01,True,True
+76,EMP1076,Sarah Moore,Customer Service Officer,6,2020-11-04,True,True
+77,EMP1077,Angela Lopez,Credit Analyst,6,2023-10-13,True,True
+78,EMP1078,Megan Young,SME Advisor,6,2018-02-22,True,True
+79,EMP1079,Steve Sanchez,Relationship Manager,6,2022-08-02,False,True
+80,EMP1080,Lisa Barnes,Digital Banking Specialist,6,2021-09-15,True,True
+81,EMP1081,Kelly Donovan,Credit Analyst,6,2015-12-03,True,True
+82,EMP1082,Mike Allen,Credit Analyst,6,2025-06-20,False,True
+83,EMP1083,Michael Evans,Customer Service Officer,6,2023-07-18,True,True
+84,EMP1084,Paul Jones,Customer Service Officer,7,2021-01-19,True,True
+85,EMP1085,Zachary Ferrell,Customer Service Officer,7,2020-03-29,True,True
+86,EMP1086,Daniel Baker,Credit Analyst,7,2023-10-29,False,True
+87,EMP1087,Shirley Suarez,Customer Service Officer,7,2022-10-10,False,True
+88,EMP1088,Christopher Bass,Relationship Manager,7,2024-11-27,True,True
+89,EMP1089,Lisa Archer,Financial Advisor,7,2022-07-31,False,True
+90,EMP1090,Aimee Montoya,Teller,7,2020-10-03,False,True
+91,EMP1091,Matthew Mcmillan,Teller,7,2024-09-21,True,True
+92,EMP1092,Brian Rodriguez,Teller,7,2022-11-13,True,True
+93,EMP1093,Denise Jacobs,Financial Advisor,7,2019-12-18,True,True
+94,EMP1094,Christina Walters,Customer Service Officer,7,2020-03-26,False,True
+95,EMP1095,John Whitehead,Financial Advisor,7,2021-10-01,True,True
+96,EMP1096,Anna Henderson,Credit Analyst,7,2023-08-25,False,True
+97,EMP1097,Aaron Wise,SME Advisor,7,2022-02-28,True,True
+98,EMP1098,Deborah Figueroa,Customer Service Officer,8,2025-01-27,True,True
+99,EMP1099,Jessica Smith,Financial Advisor,8,2025-01-27,False,True
+100,EMP1100,Stephen Mckee,Financial Advisor,8,2024-12-20,True,True
+101,EMP1101,Sandra Aguilar,Digital Banking Specialist,8,2025-03-29,False,True
+102,EMP1102,Cameron Parker,Digital Banking Specialist,8,2025-03-31,False,True
+103,EMP1103,Rebecca Valencia,SME Advisor,8,2025-01-23,True,True
+104,EMP1104,Christine Wright,Customer Service Officer,8,2025-03-25,True,True
+105,EMP1105,Richard Henson,SME Advisor,8,2025-11-30,True,True
+106,EMP1106,Marc Moore,Teller,8,2025-01-16,False,True
+107,EMP1107,Sharon Cherry,Teller,9,2019-06-21,False,True
+108,EMP1108,Sierra Johnson,Relationship Manager,9,2019-11-17,True,True
+109,EMP1109,Evelyn Galvan,Customer Service Officer,9,2018-10-01,False,True
+110,EMP1110,Sharon Cochran,SME Advisor,9,2025-08-08,True,True
+111,EMP1111,Richard Rodriguez,Digital Banking Specialist,9,2023-02-08,False,True
+112,EMP1112,Shannon Walker,SME Advisor,9,2024-08-10,True,True
+113,EMP1113,Julia Torres,Relationship Manager,9,2021-04-19,True,True
+114,EMP1114,Crystal Johnson,Customer Service Officer,9,2022-01-03,False,True
+115,EMP1115,Garrett Lin,Credit Analyst,9,2021-03-27,True,True
+116,EMP1116,Diana May,Customer Service Officer,9,2017-07-22,False,True
+117,EMP1117,William Herrera,Relationship Manager,9,2023-10-15,True,True
+118,EMP1118,Ashley Waller,SME Advisor,9,2017-06-17,True,True
+119,EMP1119,Victor Baker,Relationship Manager,9,2020-12-01,True,True
+120,EMP1120,Jeffrey Chandler,Financial Advisor,9,2020-08-14,False,True
+121,EMP1121,Larry Dixon,Customer Service Officer,10,2020-05-28,True,True
+122,EMP1122,Kenneth Scott,Teller,10,2023-03-25,True,True
+123,EMP1123,April Frost,Customer Service Officer,10,2025-07-08,False,True
+124,EMP1124,Michelle Harmon,Financial Advisor,10,2023-09-12,True,True
+125,EMP1125,Helen Jones,Relationship Manager,10,2019-08-15,True,True
+126,EMP1126,Erin Edwards,Teller,10,2022-01-11,True,True
+127,EMP1127,Michelle Evans,Customer Service Officer,10,2020-07-30,True,True
+128,EMP1128,Jason Powell,Teller,10,2023-01-15,True,True
+129,EMP1129,Cameron Fisher,Relationship Manager,10,2021-07-18,True,True
+130,EMP1130,Megan Orr,Teller,10,2020-11-13,True,True
+131,EMP1131,Elizabeth Kelley,Customer Service Officer,10,2022-01-11,True,True
+132,EMP1132,Dustin Jordan,Teller,10,2022-09-15,False,True
+133,EMP1133,Mary Marshall,Financial Advisor,10,2023-05-07,True,True
+134,EMP1134,Daniel Kennedy,Customer Service Officer,10,2022-08-01,False,True
+135,EMP1135,Rebecca Jackson,Digital Banking Specialist,10,2021-03-10,True,True
+136,EMP1136,Jose Schultz,Credit Analyst,10,2025-01-28,True,True
+137,EMP1137,Robert Potter,Financial Advisor,10,2022-05-15,True,True
+138,EMP1138,Courtney Gonzalez,SME Advisor,10,2024-09-17,True,True
+139,EMP1139,David Alvarez,Teller,10,2019-01-21,True,True
+140,EMP1140,Angel Perry,Credit Analyst,10,2020-08-06,True,True
+141,EMP1141,Cheyenne Horton,SME Advisor,10,2020-11-04,True,True
+142,EMP1142,David Douglas Jr.,Customer Service Officer,10,2024-08-21,True,True
+143,EMP1143,Patricia Rodriguez,Digital Banking Specialist,10,2019-08-29,False,True
+144,EMP1144,Christopher Rubio,Teller,10,2021-03-22,True,True
+145,EMP1145,Amber Wright,Branch Manager,10,2024-03-25,True,True
+146,EMP1146,Joyce Solis,Teller,10,2023-09-27,True,True
+147,EMP1147,Victoria Larson,Teller,10,2018-08-08,False,True
+148,EMP1148,Stephanie Salazar,Customer Service Officer,10,2019-09-26,False,True
+149,EMP1149,Kathy Rivas,Digital Banking Specialist,11,2025-11-27,True,True
+150,EMP1150,Stephanie Manning,Financial Advisor,11,2025-06-05,True,True
+151,EMP1151,David Wright,Financial Advisor,11,2025-10-02,True,True
+152,EMP1152,Pamela Boyd,Teller,11,2025-11-01,False,True
+153,EMP1153,Denise Jones,Teller,11,2025-11-09,True,True
+154,EMP1154,Devon Flores,Customer Service Officer,11,2025-02-14,True,True
+155,EMP1155,Brenda Hall,Teller,11,2024-12-11,False,True
+156,EMP1156,Michelle Brown,Customer Service Officer,11,2025-10-09,True,True
+157,EMP1157,Joshua Perry,Relationship Manager,11,2025-09-18,True,True
+158,EMP1158,Jason Stein,Teller,12,2023-02-13,False,True
+159,EMP1159,Melissa Gates,Credit Analyst,12,2020-11-21,False,True
+160,EMP1160,Jamie Smith,Digital Banking Specialist,12,2020-04-08,True,True
+161,EMP1161,Paul Castaneda,Teller,12,2020-07-05,True,True
+162,EMP1162,Jennifer Adkins,Relationship Manager,12,2024-04-13,True,True
+163,EMP1163,Lindsey Walker,Customer Service Officer,12,2020-10-19,True,True
+164,EMP1164,Jeffrey Johnson,Teller,12,2025-01-05,True,True
+165,EMP1165,Michael Powell,Financial Advisor,12,2018-09-13,True,True
+166,EMP1166,John Anderson,Relationship Manager,12,2025-02-14,True,True
+167,EMP1167,Alyssa Long,Customer Service Officer,12,2021-07-14,False,True
+168,EMP1168,Alyssa Day,Financial Advisor,12,2022-09-03,False,True
+169,EMP1169,Joel Williams,Credit Analyst,12,2021-10-09,False,True
+170,EMP1170,Daniel Murphy,SME Advisor,12,2024-11-10,True,True
+171,EMP1171,Jamie Walton,Financial Advisor,12,2023-07-15,True,True
+172,EMP1172,Darlene Miller,Customer Service Officer,13,2025-06-21,False,True
+173,EMP1173,Joshua Cooke,Teller,13,2024-06-07,False,True
+174,EMP1174,Matthew Harrington,Teller,13,2025-11-13,True,True
+175,EMP1175,Nicole Herring,Credit Analyst,13,2024-10-01,True,True
+176,EMP1176,Alex Hernandez,Financial Advisor,13,2025-09-16,False,True
+177,EMP1177,Michael Elliott,Credit Analyst,13,2024-08-28,True,True
+178,EMP1178,Michael Wang,Credit Analyst,13,2024-08-16,False,True
+179,EMP1179,Lawrence Adkins,Relationship Manager,13,2024-12-29,True,True
+180,EMP1180,Robert Oconnell,Relationship Manager,13,2025-11-02,True,True
+181,EMP1181,Alexander Collins,Credit Analyst,14,2023-04-29,False,True
+182,EMP1182,Tina Sanders,Credit Analyst,14,2022-10-14,True,True
+183,EMP1183,Angela Vaughn,Customer Service Officer,14,2023-01-27,False,True
+184,EMP1184,Ashley Barton,Customer Service Officer,14,2017-07-24,True,True
+185,EMP1185,Lindsay Martinez,Financial Advisor,14,2015-01-18,False,True
+186,EMP1186,Dr. Hannah Patterson,Teller,14,2015-04-29,False,True
+187,EMP1187,Jonathan Peterson,SME Advisor,14,2022-05-01,True,True
+188,EMP1188,Samantha Garcia,Financial Advisor,14,2018-10-19,True,True
+189,EMP1189,Madison Poole,Teller,14,2021-06-11,True,True
+190,EMP1190,Jessica Gross,Credit Analyst,14,2024-09-04,False,True
+191,EMP1191,Debra Morton,Teller,14,2018-09-25,True,True
+192,EMP1192,Karen Graham,Customer Service Officer,14,2025-11-25,False,True
+193,EMP1193,Debra Christian,Customer Service Officer,14,2016-06-29,True,True
+194,EMP1194,Angelica Keith,Financial Advisor,14,2022-08-26,True,True
+195,EMP1195,John Bishop,Branch Manager,15,2025-05-04,True,True
+196,EMP1196,Allen Rosales,Relationship Manager,15,2021-07-03,True,True
+197,EMP1197,Daniel Salinas,Teller,15,2025-08-31,True,True
+198,EMP1198,Spencer Haynes,Credit Analyst,15,2025-02-24,True,True
+199,EMP1199,Adam Vaughan,SME Advisor,15,2025-10-13,True,True
+200,EMP1200,Nathan Freeman,Digital Banking Specialist,15,2022-12-05,True,True
+201,EMP1201,Melissa Brewer,Customer Service Officer,15,2025-10-22,True,True
+202,EMP1202,Ricky Davis II,Teller,15,2019-04-16,True,True
+203,EMP1203,Elizabeth Perkins,SME Advisor,15,2020-04-28,True,True
+204,EMP1204,Joseph Coleman,Credit Analyst,15,2019-07-13,False,True
+205,EMP1205,Erin Warner,Financial Advisor,15,2023-06-08,False,True
+206,EMP1206,David Martinez,SME Advisor,15,2023-02-14,False,True
+207,EMP1207,Bryan Herrera,Teller,15,2020-12-06,True,True
+208,EMP1208,Cathy Robinson,Customer Service Officer,15,2021-04-16,False,True
+209,EMP1209,Dr. William Warren,Financial Advisor,15,2024-06-01,True,True
+210,EMP1210,Brian Lee,Relationship Manager,15,2025-06-30,True,True
+211,EMP1211,Christopher Smith,Relationship Manager,15,2019-06-20,True,True
+212,EMP1212,Denise Mccann,Teller,15,2020-11-29,True,True
+213,EMP1213,Melissa Martinez,Branch Manager,15,2024-11-28,True,True
+214,EMP1214,Katherine Salas,Teller,15,2025-03-22,True,True
+215,EMP1215,Julie Alexander,Financial Advisor,15,2022-06-14,True,True
+216,EMP1216,Anthony Everett,SME Advisor,15,2021-02-02,True,True
+217,EMP1217,Rodney Morales,Financial Advisor,15,2019-11-15,True,True
+218,EMP1218,Mark Brown,Credit Analyst,15,2021-11-27,False,True
+219,EMP1219,Justin Torres,Teller,15,2022-09-20,True,True
+220,EMP1220,Bailey Duran DDS,Customer Service Officer,15,2025-05-01,True,True
+221,EMP1221,Courtney Mills,Digital Banking Specialist,15,2024-03-05,True,True
+222,EMP1222,Jeremy Dalton,Credit Analyst,15,2022-06-25,True,True
+223,EMP1223,Elizabeth Oliver DDS,Relationship Manager,16,2025-08-10,False,True
+224,EMP1224,Theresa Clark,Teller,16,2025-03-05,True,True
+225,EMP1225,Matthew Moore,Customer Service Officer,16,2025-02-22,True,True
+226,EMP1226,Benjamin Smith,Customer Service Officer,16,2025-03-23,False,True
+227,EMP1227,Kirk Carter,SME Advisor,16,2025-07-31,True,True
+228,EMP1228,Michael Warner,Credit Analyst,16,2025-02-21,False,True
+229,EMP1229,Michael Bradshaw,Digital Banking Specialist,16,2025-04-07,True,True
+230,EMP1230,Lori Guerrero,Digital Banking Specialist,16,2025-05-03,True,True
+231,EMP1231,Jessica Stephens,Teller,16,2025-08-10,False,True
+232,EMP1232,Susan Serrano,Customer Service Officer,17,2023-11-17,True,True
+233,EMP1233,Christopher Parker,Teller,17,2020-08-16,True,True
+234,EMP1234,Laura Roberts,Teller,17,2024-05-29,True,True
+235,EMP1235,Michael Lyons,Credit Analyst,17,2022-08-31,True,True
+236,EMP1236,Kathryn Snyder,Teller,17,2018-04-17,False,True
+237,EMP1237,Andrew Reynolds,Relationship Manager,17,2016-08-12,True,True
+238,EMP1238,David Davis,Teller,17,2022-04-26,True,True
+239,EMP1239,Sara Johnston,Relationship Manager,17,2016-04-28,True,True
+240,EMP1240,Yvonne Chambers,Customer Service Officer,17,2021-01-15,True,True
+241,EMP1241,Andrew Avila,SME Advisor,17,2021-04-02,True,True
+242,EMP1242,Matthew Moon,Teller,17,2016-10-21,True,True
+243,EMP1243,Kevin Walters,Teller,17,2019-11-18,True,True
+244,EMP1244,Brandon Bailey MD,Relationship Manager,18,2025-10-04,True,True
+245,EMP1245,Shannon Rivera,SME Advisor,18,2024-10-20,True,True
+246,EMP1246,Donna Landry,Customer Service Officer,18,2020-09-09,True,True
+247,EMP1247,Krista Gibson,Credit Analyst,18,2023-04-09,True,True
+248,EMP1248,Frank Cordova,Digital Banking Specialist,18,2023-09-22,True,True
+249,EMP1249,Jose Travis,Relationship Manager,18,2024-04-10,False,True
+250,EMP1250,Kimberly Gutierrez,Financial Advisor,18,2022-08-13,True,True
+251,EMP1251,Isaiah Avila,Financial Advisor,18,2022-08-27,True,True
+252,EMP1252,Olivia Harris,Digital Banking Specialist,18,2025-03-02,True,True
+253,EMP1253,Tanya Kim,SME Advisor,18,2020-02-18,False,True
+254,EMP1254,Barbara Dudley,Financial Advisor,18,2020-06-22,False,True
+255,EMP1255,Cynthia Moore,Branch Manager,18,2020-07-23,True,True
+256,EMP1256,Kristen Davis,Credit Analyst,18,2025-02-01,False,True
+257,EMP1257,Susan Murray MD,Relationship Manager,18,2024-02-28,False,True
+258,EMP1258,Kathleen Moran,Credit Analyst,18,2022-12-29,True,True
+259,EMP1259,Denise Davenport,Credit Analyst,18,2025-01-01,True,True
+260,EMP1260,Mrs. Kristen Reyes,Branch Manager,18,2020-07-04,True,True
+261,EMP1261,Katie Suarez,Financial Advisor,18,2025-10-10,True,True
+262,EMP1262,Desiree Tyler,Customer Service Officer,18,2025-02-24,True,True
+263,EMP1263,Timothy Romero,Digital Banking Specialist,18,2023-04-04,True,True
+264,EMP1264,Diane Evans,Branch Manager,18,2023-03-18,True,True
+265,EMP1265,Yvonne Burns,Teller,18,2020-06-15,True,True
+266,EMP1266,Joshua Reed,Digital Banking Specialist,18,2020-01-04,True,True
+267,EMP1267,Kimberly Gibson,Credit Analyst,18,2021-06-04,False,True
+268,EMP1268,Colin Terry,Teller,18,2019-10-16,True,True
+269,EMP1269,Cynthia Rowe,Financial Advisor,18,2021-01-03,True,True
+270,EMP1270,Patrick Thornton,Financial Advisor,18,2022-09-01,False,True
+271,EMP1271,Jasmin Alvarado,Financial Advisor,18,2019-06-05,True,True
+272,EMP1272,Veronica Simpson,Teller,19,2023-05-10,True,True
+273,EMP1273,Jonathan Lawrence,SME Advisor,19,2020-11-06,False,True
+274,EMP1274,Shelly Alexander,Digital Banking Specialist,19,2019-04-28,False,True
+275,EMP1275,Joyce Bowen,Relationship Manager,19,2022-11-19,True,True
+276,EMP1276,Matthew Moore,Relationship Manager,19,2020-03-08,False,True
+277,EMP1277,Wayne Morgan,Customer Service Officer,19,2024-01-09,True,True
+278,EMP1278,Marie Christian,Teller,19,2019-02-24,False,True
+279,EMP1279,Shannon James,Credit Analyst,19,2021-04-23,True,True
+280,EMP1280,Nathan Malone,Financial Advisor,19,2024-10-17,False,True
+281,EMP1281,Amanda Jones,Teller,19,2018-10-08,False,True
+282,EMP1282,Tammie Bright,SME Advisor,19,2021-07-22,True,True
+283,EMP1283,Jessica Garcia,SME Advisor,19,2021-05-20,True,True
+284,EMP1284,Shelia Wallace,Financial Advisor,19,2023-05-05,True,True
+285,EMP1285,Stephanie Williams,SME Advisor,19,2025-01-09,False,True
+286,EMP1286,Elaine Brooks,Customer Service Officer,20,2023-06-06,True,True
+287,EMP1287,Joseph Knight,Teller,20,2019-06-03,False,True
+288,EMP1288,Carolyn Miller,Credit Analyst,20,2018-06-29,True,True
+289,EMP1289,Lisa Allen,Customer Service Officer,20,2024-10-24,True,True
+290,EMP1290,Briana Murray,Relationship Manager,20,2020-11-27,True,True
+291,EMP1291,David Smith,Financial Advisor,20,2020-05-10,False,True
+292,EMP1292,Stephanie Byrd,Customer Service Officer,20,2025-06-12,True,True
+293,EMP1293,Jeremy Reed,Relationship Manager,20,2017-09-10,True,True
+294,EMP1294,Margaret Coleman,Teller,20,2018-07-29,True,True
+295,EMP1295,Ryan Gonzalez,Financial Advisor,20,2025-02-05,True,True
+296,EMP1296,John Young,Digital Banking Specialist,20,2020-08-27,False,True
+297,EMP1297,Laura Haney,Financial Advisor,20,2017-12-04,True,True
+298,EMP1298,William Barrett,Teller,20,2023-05-18,True,True
+299,EMP1299,Keith Jennings,Credit Analyst,20,2025-02-19,True,True
+300,EMP1300,Amber Obrien,Credit Analyst,21,2018-09-27,False,True
+301,EMP1301,Tanner Mitchell DDS,Digital Banking Specialist,21,2024-01-12,True,True
+302,EMP1302,Heather Fields,Relationship Manager,21,2018-02-19,False,True
+303,EMP1303,Megan Le,Relationship Manager,21,2018-01-23,True,True
+304,EMP1304,Sara Fuller,Teller,21,2023-09-17,True,True
+305,EMP1305,Maria Parker,Digital Banking Specialist,21,2020-06-03,True,True
+306,EMP1306,Kevin Oconnor,Financial Advisor,21,2019-07-09,True,True
+307,EMP1307,Edward Burgess,Financial Advisor,21,2022-03-09,False,True
+308,EMP1308,Carlos Ryan,Teller,21,2020-09-26,True,True
+309,EMP1309,Kiara Mcintyre,Relationship Manager,21,2025-10-06,True,True
+310,EMP1310,Dawn Summers,Credit Analyst,21,2018-02-28,False,True
+311,EMP1311,Dr. Paul Morgan,Customer Service Officer,21,2019-12-11,True,True
+312,EMP1312,Victor Taylor,Branch Manager,21,2018-12-11,False,True
+313,EMP1313,Shannon Ramsey,Customer Service Officer,21,2019-04-21,True,True
+314,EMP1314,Tracy Ballard,Digital Banking Specialist,22,2023-03-24,True,True
+315,EMP1315,Richard Smith,Teller,22,2022-09-12,True,True
+316,EMP1316,Jordan Chambers,Relationship Manager,22,2023-08-09,True,True
+317,EMP1317,Lauren Carson,Customer Service Officer,22,2022-04-01,True,True
+318,EMP1318,Ashley Hall,Teller,22,2023-09-27,True,True
+319,EMP1319,Stephen Hoffman,SME Advisor,22,2019-06-30,True,True
+320,EMP1320,Connie Brown,Relationship Manager,22,2024-06-18,True,True
+321,EMP1321,Susan Turner,Teller,22,2023-09-28,True,True
+322,EMP1322,Charles Shah,Teller,22,2020-04-09,True,True
+323,EMP1323,Johnathan Davis,Digital Banking Specialist,22,2025-04-30,True,True
+324,EMP1324,Brandy Chavez,Customer Service Officer,22,2023-12-17,True,True
+325,EMP1325,Natalie Bautista,Financial Advisor,22,2021-01-13,True,True
+326,EMP1326,Patrick Moore,Financial Advisor,22,2025-10-04,False,True
+327,EMP1327,Brett Burns,Financial Advisor,22,2019-07-08,False,True
+328,EMP1328,Trevor Johnson,Teller,22,2023-05-13,True,True
+329,EMP1329,Jeremy Sampson,Customer Service Officer,22,2024-12-16,True,True
+330,EMP1330,Ariana Jennings,Digital Banking Specialist,22,2022-07-29,False,True
+331,EMP1331,Vanessa Howard,Digital Banking Specialist,22,2020-12-18,False,True
+332,EMP1332,Colton Martinez,Credit Analyst,22,2024-11-21,True,True
+333,EMP1333,Jordan Bates,Teller,22,2024-05-16,True,True
+334,EMP1334,Linda Smith,Teller,22,2022-05-10,True,True
+335,EMP1335,Dana Martinez,Teller,22,2021-04-05,False,True
+336,EMP1336,Andrea Hubbard,Teller,22,2022-01-19,True,True
+337,EMP1337,Daniel Kane,Credit Analyst,22,2025-01-01,False,True
+338,EMP1338,Charles Lester,Credit Analyst,22,2021-07-26,True,True
+339,EMP1339,Scott Thomas,Digital Banking Specialist,22,2020-04-09,True,True
+340,EMP1340,David Thompson,Financial Advisor,22,2021-12-02,True,True
+341,EMP1341,Allison Smith,Digital Banking Specialist,22,2020-05-16,True,True
+342,EMP1342,Cynthia Morris,Relationship Manager,23,2025-04-06,False,True
+343,EMP1343,Anthony Harmon,SME Advisor,23,2018-08-14,True,True
+344,EMP1344,Nichole Alvarez,SME Advisor,23,2020-08-04,True,True
+345,EMP1345,Kayla Rodriguez,Customer Service Officer,23,2017-09-15,True,True
+346,EMP1346,Theresa Williams,Customer Service Officer,23,2019-01-23,False,True
+347,EMP1347,Sharon Boyd,Customer Service Officer,23,2016-06-03,True,True
+348,EMP1348,Victor Brown,Digital Banking Specialist,23,2022-11-02,True,True
+349,EMP1349,James Parks,Financial Advisor,23,2019-01-29,True,True
+350,EMP1350,Theodore Jones Jr.,Teller,23,2019-10-11,False,True
+351,EMP1351,Ana Hill,SME Advisor,23,2022-10-25,True,True
+352,EMP1352,Kimberly Nguyen,Credit Analyst,23,2020-01-11,False,True
+353,EMP1353,Kerry Chavez DDS,SME Advisor,23,2017-10-26,True,True
+354,EMP1354,Michael Farrell,Relationship Manager,23,2021-09-25,True,True
+355,EMP1355,Patricia Le,Relationship Manager,23,2019-03-09,True,True
+356,EMP1356,Jesse Perez,Financial Advisor,24,2018-09-18,False,True
+357,EMP1357,Jesse Perry,Customer Service Officer,24,2016-08-09,False,True
+358,EMP1358,Jeffery Ortega,Teller,24,2016-12-04,False,True
+359,EMP1359,Christian Leblanc,Customer Service Officer,24,2018-03-02,False,True
+360,EMP1360,Ronald Davis,Financial Advisor,24,2024-04-08,False,True
+361,EMP1361,Parker Cain,Credit Analyst,24,2017-06-19,True,True
+362,EMP1362,Laurie Hoffman,Financial Advisor,24,2018-12-31,True,True
+363,EMP1363,Bryan Gomez,Teller,24,2023-08-04,False,True
+364,EMP1364,Nicole Parrish,Relationship Manager,24,2018-08-23,True,True
+365,EMP1365,Tracy Burke,SME Advisor,24,2017-09-16,True,True
+366,EMP1366,Kenneth Lewis,Relationship Manager,24,2018-03-27,True,True
+367,EMP1367,Courtney Rodriguez,Financial Advisor,24,2025-10-29,False,True
+368,EMP1368,Holly Farmer,SME Advisor,24,2020-10-12,True,True
+369,EMP1369,Renee Bruce,Customer Service Officer,24,2025-09-08,True,True
+370,EMP1370,Sabrina Austin,Credit Analyst,25,2017-05-30,True,True
+371,EMP1371,Allison Hickman,SME Advisor,25,2023-02-21,True,True
+372,EMP1372,Debra White,Relationship Manager,25,2020-01-25,True,True
+373,EMP1373,Ellen Morgan,Teller,25,2019-01-23,True,True
+374,EMP1374,Sergio Knight,SME Advisor,25,2017-10-27,True,True
+375,EMP1375,Charles Schultz,Teller,25,2016-09-20,True,True
+376,EMP1376,Paul Lewis,Customer Service Officer,25,2016-10-09,True,True
+377,EMP1377,Glen Wood,Relationship Manager,25,2024-03-20,True,True
+378,EMP1378,Paula Bradley,Customer Service Officer,25,2021-07-12,True,True
+379,EMP1379,Anthony Moore,Financial Advisor,25,2024-03-02,True,True
+380,EMP1380,Megan Nelson,Relationship Manager,25,2024-03-04,True,True
+381,EMP1381,Karla Ramos,Teller,25,2020-03-05,True,True
+382,EMP1382,Paul Wilson,Relationship Manager,25,2015-04-18,True,True
+383,EMP1383,Douglas Gregory,Teller,25,2016-02-22,True,True
+384,EMP1384,Mr. Andrew Foster,Teller,25,2022-02-10,True,True
+385,EMP1385,Aimee Turner,Teller,25,2017-09-01,True,True
+386,EMP1386,Chad Scott,Teller,25,2025-02-22,False,True
+387,EMP1387,Adam Burgess,Relationship Manager,25,2015-05-09,True,True
+388,EMP1388,James Padilla,Customer Service Officer,25,2015-07-22,True,True
+389,EMP1389,Sandra Drake,Credit Analyst,25,2017-03-05,False,True
+390,EMP1390,Scott Williams,Digital Banking Specialist,25,2022-07-21,True,True
+391,EMP1391,Thomas Atkins,Teller,25,2017-04-17,False,True
+392,EMP1392,Laura Mckinney,Credit Analyst,25,2015-12-11,True,True
+393,EMP1393,Brian Smith,Financial Advisor,25,2023-09-30,True,True
+394,EMP1394,Robert Montgomery,Branch Manager,25,2018-03-01,True,True
+395,EMP1395,Tamara Davis,Relationship Manager,25,2023-09-04,True,True
+396,EMP1396,Dana Chapman,Relationship Manager,25,2017-05-14,False,True
+397,EMP1397,Jennifer Collins,Teller,25,2015-05-04,True,True
+398,EMP1398,Gary Jackson,Customer Service Officer,26,2022-01-15,False,True
+399,EMP1399,Ashley Hicks,Financial Advisor,26,2021-12-25,True,True
+400,EMP1400,Hannah Luna,Customer Service Officer,26,2025-06-14,True,True
+401,EMP1401,Robin Young,Customer Service Officer,26,2022-02-12,True,True
+402,EMP1402,Craig Morrison,Branch Manager,26,2023-07-22,True,True
+403,EMP1403,Mary Thompson,Credit Analyst,26,2021-05-22,True,True
+404,EMP1404,Kathleen Webster,Customer Service Officer,26,2020-02-23,False,True
+405,EMP1405,Joann Glass,SME Advisor,26,2020-06-25,False,True
+406,EMP1406,Madison Weber,Customer Service Officer,26,2020-10-11,True,True
+407,EMP1407,Lori Hernandez,Financial Advisor,26,2023-02-17,False,True
+408,EMP1408,Jeremy Turner,Relationship Manager,26,2025-07-16,True,True
+409,EMP1409,Anthony Romero,Customer Service Officer,26,2023-01-02,True,True
+410,EMP1410,Jesse Brown,SME Advisor,26,2023-09-15,True,True
+411,EMP1411,Angela Lin,Relationship Manager,26,2024-02-21,False,True
+412,EMP1412,Lisa Hunter,Teller,27,2020-01-31,False,True
+413,EMP1413,Julian Conner,Customer Service Officer,27,2025-10-15,True,True
+414,EMP1414,Joanna Pacheco,Credit Analyst,27,2022-05-03,True,True
+415,EMP1415,Erica Alvarez,Digital Banking Specialist,27,2017-05-06,False,True
+416,EMP1416,Antonio Garcia,Teller,27,2023-08-24,True,True
+417,EMP1417,Gwendolyn Klein,Branch Manager,27,2025-07-03,True,True
+418,EMP1418,Carrie Wright,Financial Advisor,27,2019-04-03,True,True
+419,EMP1419,Jeffrey Mills,Customer Service Officer,27,2021-12-19,True,True
+420,EMP1420,Jake Campbell,Financial Advisor,27,2025-03-16,True,True
+421,EMP1421,George Harper,SME Advisor,27,2024-08-14,True,True
+422,EMP1422,Maria Jones,SME Advisor,27,2022-09-16,True,True
+423,EMP1423,Michael Mitchell,Financial Advisor,27,2025-04-05,True,True
+424,EMP1424,Mary Escobar,Customer Service Officer,27,2021-04-30,True,True
+425,EMP1425,Felicia Aguilar,Relationship Manager,27,2023-08-18,True,True
+426,EMP1426,Gregory Ponce,Teller,27,2025-06-28,True,True
+427,EMP1427,Jenna Larson,Teller,27,2021-04-08,True,True
+428,EMP1428,Emily Bennett,Financial Advisor,27,2020-08-03,False,True
+429,EMP1429,Robin Santiago,Relationship Manager,27,2019-07-13,True,True
+430,EMP1430,Nancy Jennings,Customer Service Officer,27,2025-10-25,True,True
+431,EMP1431,Maria Henderson,Relationship Manager,27,2016-06-17,True,True
+432,EMP1432,Jack White,Digital Banking Specialist,27,2019-01-12,True,True
+433,EMP1433,Travis Tucker,Teller,27,2017-03-22,False,True
+434,EMP1434,Chad Jones,Digital Banking Specialist,27,2019-03-30,False,True
+435,EMP1435,Ashley Wise,Relationship Manager,27,2024-12-13,False,True
+436,EMP1436,Sophia Johnson,Customer Service Officer,27,2025-03-24,False,True
+437,EMP1437,Ralph Anderson,Financial Advisor,27,2024-07-05,True,True
+438,EMP1438,Christopher Guerra,Digital Banking Specialist,27,2025-10-18,True,True
+439,EMP1439,Rhonda Martin,Teller,27,2023-08-21,False,True
+440,EMP1440,Jason Rhodes,SME Advisor,28,2021-11-28,True,True
+441,EMP1441,Jeremy Mitchell,Digital Banking Specialist,28,2021-05-19,False,True
+442,EMP1442,Joann Ferguson,Relationship Manager,28,2025-01-24,False,True
+443,EMP1443,Robert Harrison,Customer Service Officer,28,2025-08-19,False,True
+444,EMP1444,Holly Valentine,Customer Service Officer,28,2023-08-23,True,True
+445,EMP1445,Mrs. Diane Reyes,Branch Manager,28,2025-10-10,True,True
+446,EMP1446,Tracy Montoya,Relationship Manager,28,2023-03-12,True,True
+447,EMP1447,Brenda Wright,Financial Advisor,28,2022-11-14,False,True
+448,EMP1448,Shelly Spencer,Relationship Manager,28,2024-10-24,True,True
+449,EMP1449,Ryan Rosales,Digital Banking Specialist,28,2023-12-22,True,True
+450,EMP1450,Phillip Nelson,Digital Banking Specialist,28,2021-12-09,False,True
+451,EMP1451,Brittany Kim,Relationship Manager,28,2023-06-29,True,True
+452,EMP1452,Courtney Hayes,Teller,28,2022-02-03,True,True
+453,EMP1453,Alexander Brown,Customer Service Officer,28,2021-03-23,True,True
+454,EMP1454,Cynthia Vang,Teller,29,2024-12-16,False,True
+455,EMP1455,Alfred Galvan,SME Advisor,29,2024-06-02,False,True
+456,EMP1456,Marie Moody,Relationship Manager,29,2016-05-23,True,True
+457,EMP1457,Dustin Gallegos,Digital Banking Specialist,29,2019-06-12,True,True
+458,EMP1458,Brenda Thornton,Customer Service Officer,29,2018-07-22,True,True
+459,EMP1459,Aaron Miller,Customer Service Officer,29,2021-09-23,True,True
+460,EMP1460,Ruben Dunn,Teller,29,2016-10-08,False,True
+461,EMP1461,Kelsey Rodriguez,Digital Banking Specialist,29,2024-11-07,True,True
+462,EMP1462,Eric Williams,Financial Advisor,29,2023-12-22,True,True
+463,EMP1463,Riley Bryant,Financial Advisor,29,2015-05-06,False,True
+464,EMP1464,Taylor Carlson,Financial Advisor,29,2016-01-30,True,True
+465,EMP1465,Jose Allen,Customer Service Officer,29,2025-08-16,True,True
+466,EMP1466,Jeffrey Mendez,Relationship Manager,29,2022-11-09,False,True
+467,EMP1467,Jason Beck,SME Advisor,29,2015-03-11,True,True
+468,EMP1468,William Jones,SME Advisor,30,2023-10-21,True,True
+469,EMP1469,Katie Mcneil,Financial Advisor,30,2018-11-25,True,True
+470,EMP1470,Jeanette Harrison,Customer Service Officer,30,2024-04-14,True,True
+471,EMP1471,Veronica King,Customer Service Officer,30,2024-11-03,False,True
+472,EMP1472,Richard Cooper,Financial Advisor,30,2023-05-25,False,True
+473,EMP1473,Lori Ingram,Credit Analyst,30,2021-03-21,True,True
+474,EMP1474,Evelyn Williams,Credit Analyst,30,2022-03-24,True,True
+475,EMP1475,Robin Thompson,Customer Service Officer,30,2020-01-22,False,True
+476,EMP1476,Julie Dominguez,Teller,30,2019-12-07,True,True
+477,EMP1477,Robin Brown,Teller,30,2025-02-16,True,True
+478,EMP1478,Judith Carter,Customer Service Officer,30,2025-08-03,False,True
+479,EMP1479,Curtis Williams,Customer Service Officer,30,2020-08-16,True,True
+480,EMP1480,Kaylee Hays,Financial Advisor,30,2024-02-17,True,True
+481,EMP1481,Dawn Mullins,Teller,30,2021-02-13,True,True
+482,EMP1482,Howard Norman,Customer Service Officer,31,2025-06-02,True,True
+483,EMP1483,Evelyn Martinez,Financial Advisor,31,2025-05-02,False,True
+484,EMP1484,Steve Paul,SME Advisor,31,2025-08-18,True,True
+485,EMP1485,Jasmine Beltran,Teller,31,2025-07-13,True,True
+486,EMP1486,Jonathan Glass MD,Financial Advisor,31,2025-05-10,True,True
+487,EMP1487,Monica Miller,Credit Analyst,31,2025-09-21,True,True
+488,EMP1488,Samantha Gardner,Relationship Manager,31,2025-05-10,True,True
+489,EMP1489,Bobby Guerrero,Branch Manager,31,2025-09-17,True,True
+490,EMP1490,Lance Simmons,Digital Banking Specialist,31,2025-08-07,True,True
+491,EMP1491,Heather Williams,SME Advisor,32,2022-01-07,False,True
+492,EMP1492,Heather Bolton,SME Advisor,32,2022-03-04,False,True
+493,EMP1493,William Gould,Financial Advisor,32,2021-11-11,True,True
+494,EMP1494,Mark Cox,Financial Advisor,32,2023-09-24,True,True
+495,EMP1495,Meghan Cisneros,Customer Service Officer,32,2015-08-05,True,True
+496,EMP1496,Lawrence Harrington,Relationship Manager,32,2019-09-13,True,True
+497,EMP1497,Austin Osborne,SME Advisor,32,2024-03-15,False,True
+498,EMP1498,James Bradley,SME Advisor,32,2023-09-30,True,True
+499,EMP1499,Meghan Rush,Teller,32,2024-08-01,True,True
+500,EMP1500,Phillip Berry,Teller,32,2019-08-22,True,True
+501,EMP1501,Jennifer Banks,Teller,32,2025-04-10,True,True
+502,EMP1502,Brian Fitzgerald,Digital Banking Specialist,32,2018-07-15,True,True
+503,EMP1503,Mr. Justin Green III,Customer Service Officer,32,2016-01-13,True,True
+504,EMP1504,Zachary Mitchell,SME Advisor,32,2024-03-05,True,True
+505,EMP1505,Katherine Martinez,Digital Banking Specialist,33,2018-12-19,True,True
+506,EMP1506,Jodi Roach,SME Advisor,33,2020-01-04,True,True
+507,EMP1507,Brandon Fleming,Digital Banking Specialist,33,2025-07-31,True,True
+508,EMP1508,Emma Reed,Financial Advisor,33,2017-07-13,True,True
+509,EMP1509,Joshua Vance,Credit Analyst,33,2024-01-10,True,True
+510,EMP1510,Michelle Ho,Teller,33,2023-09-15,True,True
+511,EMP1511,Rebecca Hicks,Digital Banking Specialist,33,2022-04-23,True,True
+512,EMP1512,Curtis Taylor,Customer Service Officer,33,2019-04-01,False,True
+513,EMP1513,Allison Spencer,Financial Advisor,33,2023-12-16,False,True
+514,EMP1514,Robert Arnold,Teller,33,2018-10-21,True,True
+515,EMP1515,Angelica Parker,Financial Advisor,33,2022-03-30,False,True
+516,EMP1516,Dr. Kelly Hammond DVM,Customer Service Officer,33,2021-12-03,False,True
+517,EMP1517,William Day,Financial Advisor,33,2018-11-16,False,True
+518,EMP1518,Michael Cooper,Credit Analyst,33,2018-02-02,False,True
+519,EMP1519,Penny Bowman,Financial Advisor,34,2025-08-01,True,True
+520,EMP1520,Vincent Reynolds,Financial Advisor,34,2016-01-25,True,True
+521,EMP1521,Amy Martinez,Digital Banking Specialist,34,2017-01-09,False,True
+522,EMP1522,Christopher Morris,Teller,34,2023-09-09,True,True
+523,EMP1523,Hannah Everett,Digital Banking Specialist,34,2017-11-26,True,True
+524,EMP1524,Sarah King,SME Advisor,34,2016-06-22,True,True
+525,EMP1525,Krista Martinez,Teller,34,2017-06-14,True,True
+526,EMP1526,Joseph Shaw,Teller,34,2015-05-21,False,True
+527,EMP1527,Todd Moore,SME Advisor,34,2023-07-19,True,True
+528,EMP1528,Michelle Jacobs,SME Advisor,34,2024-04-15,True,True
+529,EMP1529,Kristy Bryan,Credit Analyst,34,2015-07-21,True,True
+530,EMP1530,Angel May,Digital Banking Specialist,34,2021-10-03,False,True
+531,EMP1531,Marilyn Wang,SME Advisor,34,2023-07-11,True,True
+532,EMP1532,Mark Jimenez,SME Advisor,34,2019-10-26,False,True
+533,EMP1533,Donna Frye,Teller,35,2023-03-28,True,True
+534,EMP1534,Dr. Michael Evans,Financial Advisor,35,2025-10-11,True,True
+535,EMP1535,Anthony Gonzales,Financial Advisor,35,2020-09-21,False,True
+536,EMP1536,Mr. Lawrence Edwards,Teller,35,2025-07-04,False,True
+537,EMP1537,Morgan Valencia,Customer Service Officer,35,2018-06-17,True,True
+538,EMP1538,Bianca Wood,Digital Banking Specialist,35,2018-12-16,False,True
+539,EMP1539,Emma Owens,Digital Banking Specialist,35,2023-12-19,True,True
+540,EMP1540,David Davis,Financial Advisor,35,2019-02-25,False,True
+541,EMP1541,James Gilbert,Financial Advisor,35,2017-10-02,False,True
+542,EMP1542,Sean Moore,Credit Analyst,35,2016-06-11,True,True
+543,EMP1543,Kenneth Edwards,SME Advisor,35,2021-10-28,True,True
+544,EMP1544,Kathleen Robertson,Teller,35,2018-01-15,True,True
+545,EMP1545,Mr. Alexander Landry MD,SME Advisor,35,2018-07-05,True,True
+546,EMP1546,Cindy Gomez,Credit Analyst,35,2020-03-14,True,True
+547,EMP1547,Johnny Khan,Relationship Manager,35,2021-10-10,True,True
+548,EMP1548,Julie Herrera,Relationship Manager,35,2024-01-04,True,True
+549,EMP1549,Jessica Khan,Relationship Manager,35,2019-10-16,False,True
+550,EMP1550,Pamela Diaz,SME Advisor,35,2021-01-28,False,True
+551,EMP1551,Kelly Lee,Teller,35,2023-02-18,True,True
+552,EMP1552,Angel Gordon,Teller,35,2019-09-20,True,True
+553,EMP1553,Diana Hays,Digital Banking Specialist,35,2019-09-13,True,True
+554,EMP1554,Barbara Hester,Credit Analyst,35,2016-07-21,True,True
+555,EMP1555,Robert Morgan,Financial Advisor,35,2016-07-02,True,True
+556,EMP1556,Nicole Gonzalez,SME Advisor,35,2018-09-05,False,True
+557,EMP1557,Kathryn Williams,Customer Service Officer,35,2016-01-12,True,True
+558,EMP1558,Gary Wells,Digital Banking Specialist,35,2018-03-08,False,True
+559,EMP1559,Larry Robertson,Teller,35,2024-02-03,True,True
+560,EMP1560,Louis Martin,Relationship Manager,35,2016-10-26,True,True

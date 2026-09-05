@@ -1,0 +1,36 @@
+branch_id,branch_code,branch_name,city,region,latitude,longitude,branch_type,open_date,is_active
+1,AMB101,Amarco Riyadh Main,Riyadh,Riyadh,24.6824,46.697814,Flagship,2010-12-24,True
+2,AMB102,Amarco Riyadh North,Riyadh,Riyadh,24.655069,46.636235,Digital Hub,2024-02-12,True
+3,AMB103,Amarco Riyadh South,Riyadh,Riyadh,24.704113,46.674796,Digital Hub,2025-01-02,True
+4,AMB104,Amarco Riyadh East,Riyadh,Riyadh,24.739982,46.698634,Digital Hub,2025-02-23,True
+5,AMB105,Amarco Riyadh West,Riyadh,Riyadh,24.747417,46.689325,Standard,2018-07-24,True
+6,AMB106,Amarco Riyadh Central,Riyadh,Riyadh,24.724663,46.646534,Standard,2014-12-07,True
+7,AMB107,Amarco Riyadh Main,Riyadh,Riyadh,24.712102,46.669754,Standard,2019-05-27,True
+8,AMB108,Amarco Riyadh North,Riyadh,Riyadh,24.750276,46.670664,Digital Hub,2024-12-16,True
+9,AMB109,Amarco Riyadh South,Riyadh,Riyadh,24.703036,46.691269,Standard,2017-06-04,True
+10,AMB110,Amarco Jeddah Main,Jeddah,Makkah,21.496763,39.204882,Flagship,2018-07-11,True
+11,AMB111,Amarco Jeddah North,Jeddah,Makkah,21.550049,39.180308,Digital Hub,2024-12-07,True
+12,AMB112,Amarco Jeddah South,Jeddah,Makkah,21.461387,39.210979,Standard,2013-07-27,True
+13,AMB113,Amarco Jeddah East,Jeddah,Makkah,21.482382,39.167295,Digital Hub,2024-04-04,True
+14,AMB114,Amarco Jeddah West,Jeddah,Makkah,21.505318,39.214798,Standard,2012-06-26,True
+15,AMB115,Amarco Jeddah Central,Jeddah,Makkah,21.450664,39.208795,Flagship,2019-02-13,True
+16,AMB116,Amarco Makkah Main,Makkah,Makkah,21.396065,39.861401,Digital Hub,2025-02-20,True
+17,AMB117,Amarco Makkah North,Makkah,Makkah,21.415243,39.864608,SME Center,2013-02-27,True
+18,AMB118,Amarco Dammam Main,Dammam,Eastern,26.422727,50.097474,Flagship,2019-02-13,True
+19,AMB119,Amarco Dammam North,Dammam,Eastern,26.376985,50.07921,Standard,2018-07-19,True
+20,AMB120,Amarco Dammam South,Dammam,Eastern,26.401534,50.080546,Standard,2016-02-01,True
+21,AMB121,Amarco Dammam East,Dammam,Eastern,26.394725,50.117848,Standard,2012-09-08,True
+22,AMB122,Amarco Khobar Main,Khobar,Eastern,26.207153,50.201983,Flagship,2019-05-14,True
+23,AMB123,Amarco Khobar North,Khobar,Eastern,26.238537,50.2209,Standard,2016-03-11,True
+24,AMB124,Amarco Dhahran Main,Dhahran,Eastern,26.222229,50.065039,Standard,2016-08-08,True
+25,AMB125,Amarco Medina Main,Medina,Madinah,24.486429,39.535201,Flagship,2013-01-11,True
+26,AMB126,Amarco Medina North,Medina,Madinah,24.539615,39.573473,Standard,2018-12-31,True
+27,AMB127,Amarco Taif Main,Taif,Makkah,21.257482,40.420556,Flagship,2014-10-04,True
+28,AMB128,Amarco Abha Main,Abha,Aseer,18.20712,42.519003,Standard,2020-11-28,True
+29,AMB129,Amarco Abha North,Abha,Aseer,18.205508,42.493848,Standard,2013-07-08,True
+30,AMB130,Amarco Tabuk Main,Tabuk,Tabuk,28.414409,36.557418,Standard,2018-06-14,True
+31,AMB131,Amarco Buraidah Main,Buraidah,Qassim,26.340422,43.988396,Digital Hub,2025-03-26,True
+32,AMB132,Amarco Buraidah North,Buraidah,Qassim,26.323045,43.962301,Standard,2015-06-06,True
+33,AMB133,Amarco Hail Main,Hail,Hail,27.47128,41.647287,Standard,2017-06-27,True
+34,AMB134,Amarco Jazan Main,Jazan,Jazan,16.859283,42.573093,Standard,2013-10-02,True
+35,AMB135,Amarco Najran Main,Najran,Najran,17.481055,44.166677,Flagship,2015-06-04,True
