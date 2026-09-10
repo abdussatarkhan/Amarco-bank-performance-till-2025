@@ -1,5 +1,6 @@
 # Amarco Bank Performance & Risk Intelligence (2022–2025)
 
+[![CI](https://github.com/abdussatarkhan/amarco_repo_clone/actions/workflows/ci.yml/badge.svg)](https://github.com/abdussatarkhan/amarco_repo_clone/actions)
 [![Power BI](https://img.shields.io/badge/Power_BI-Banking_KPIs-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)](https://powerbi.microsoft.com/) [![PostgreSQL](https://img.shields.io/badge/PostgreSQL_16-Star_Schema-336791?style=for-the-badge&logo=postgresql&logoColor=white)](https://www.postgresql.org/) [![D3.js](https://img.shields.io/badge/D3.js-Interactive_Charts-F9A03C?style=for-the-badge&logo=d3dotjs&logoColor=white)](https://d3js.org/) [![Python](https://img.shields.io/badge/Python-ETL_Engine-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
 [![Author](https://img.shields.io/badge/Author-Abdussatar-E50914?style=for-the-badge&logo=github&logoColor=white)](https://github.com/abdussatarkhan)
 
