@@ -1,0 +1,9 @@
+[project]
+name = "amarco_bank_performance_till_2025"
+version = "1.0.0"
+requires-python = ">=3.10"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = [".", "scripts"]
+addopts = "-ra"
