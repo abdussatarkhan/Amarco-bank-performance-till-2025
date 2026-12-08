@@ -1,4 +1,4 @@
-name: CI / Automated Testing
+name: Amarco-bank-performance-till-2025 CI Pipeline
 
 on:
   push:
@@ -7,11 +7,11 @@ on:
     branches: [ main, master ]
 
 jobs:
-  test:
+  verify:
     runs-on: ubuntu-latest
     strategy:
       matrix:
-        python-version: ['3.10', '3.11', '3.12']
+        python-version: ['3.11', '3.12']
 
     steps:
     - uses: actions/checkout@v4
@@ -27,11 +27,11 @@ jobs:
         if [ -f requirements.txt ]; then pip install -r requirements.txt; fi
         pip install pytest flake8
 
-    - name: Lint with Flake8
+    - name: Bytecode & Static Lint Checks
       run: |
-        # stop the build if there are Python syntax errors or undefined names
-        flake8 . --count --select=E9,F63,F7,F82 --show-source --statistics || true
+        python -m compileall -q .
+        flake8 . --count --select=E9,F63,F7,F82 --show-source --statistics
 
-    - name: Run Tests with Pytest
+    - name: Run Unit & Integration Tests
       run: |
-        if [ -d tests ]; then pytest tests/; else echo "No tests directory found, syntax check passing."; fi
+        pytest tests/ -v
